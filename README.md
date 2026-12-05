@@ -1,6 +1,6 @@
 # TicketPlus Realtime Service
 
-The package and CI workflow are development scaffolds. Their checks validate the scaffold; the service functionality is still to be implemented.
+The service verifies JWT handshakes, checks room authorization with booking-service, forwards validated Redis Pub/Sub messages, and prompts clients to resynchronize after connection.
 
 Socket.io transport only. It authenticates JWT handshakes, validates room membership via booking-service, bridges Redis Pub/Sub events, and provides server-clock synchronization. Pricing and anti-scalper writes remain in booking-service.
 
