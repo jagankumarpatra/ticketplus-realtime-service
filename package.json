@@ -1,6 +1,8 @@
 {
   "name": "ticketplus-realtime-service",
   "version": "0.1.0",
+  "packageManager": "pnpm@11.25.0",
+  "engines": { "node": "22.x" },
   "private": true,
   "type": "module",
   "scripts": {
