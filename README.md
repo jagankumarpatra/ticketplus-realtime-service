@@ -1,5 +1,7 @@
 # TicketPlus Realtime Service
 
+**[Open the live TicketPlus app ↗](https://ticketplus-serverless-ops-fh7d.vercel.app/)**
+
 ### Seat changes should travel as fast as the audience
 
 An authenticated Socket.IO layer distributes booking events to authorized rooms and helps clients resynchronize after connection or reconnection.
